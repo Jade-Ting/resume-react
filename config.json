@@ -1,0 +1,28 @@
+{
+  "routes": [
+    {
+      "path": "/",
+      "src": "src/pages/Home.tsx"
+    },
+    {
+      "path": "/resume",
+      "src": "src/pages/Resume.tsx"
+    },
+    {
+      "path": "/about",
+      "src": "src/pages/About.tsx"
+    },
+    {
+      "path": "/contact",
+      "src": "src/pages/Contact.tsx"
+    }
+  ],
+  "components": [
+    {"name": "Navigation", "src": "src/components/Navigation.tsx"},
+    {"name": "Footer", "src": "src/components/Footer.tsx"},
+    {"name": "ParticleCanvas", "src": "src/components/ParticleCanvas.tsx"},
+    {"name": "SketchyCard", "src": "src/components/SketchyCard.tsx"},
+    {"name": "SketchyButton", "src": "src/components/SketchyButton.tsx"},
+    {"name": "SkillRadar", "src": "src/components/SkillRadar.tsx"}
+  ]
+}

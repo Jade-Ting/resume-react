@@ -1,0 +1,74 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme inline {
+  --font-sans: var(--fontSans);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-secondary: var(--secondary);
+  --color-accent: var(--accent);
+}
+
+:root {
+  --fontSans: "Nunito", "Comic Sans MS", "Chalkboard SE", sans-serif;
+  --background: rgb(253, 252, 245); /* Paper texture color */
+  --foreground: rgb(40, 40, 40);
+  --primary: rgb(253, 216, 53); /* Warm Yellow */
+  --secondary: rgb(140, 213, 213); /* Light Mint/Blue */
+  --accent: rgb(242, 166, 166); /* Soft Pink/Coral */
+}
+
+@layer base {
+  body {
+    @apply bg-background text-foreground font-sans selection:bg-primary selection:text-foreground;
+    background-image: 
+      radial-gradient(rgb(200, 200, 200) 1px, transparent 1px),
+      radial-gradient(rgb(200, 200, 200) 1px, transparent 1px);
+    background-size: 40px 40px;
+    background-position: 0 0, 20px 20px;
+  }
+}
+
+@layer utilities {
+  .sketchy-border {
+    border: 3px solid rgb(40, 40, 40);
+    border-radius: 255px 15px 225px 15px/15px 225px 15px 255px;
+    box-shadow: 4px 4px 0px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+  }
+  
+  .sketchy-border-hover:hover {
+    border-radius: 15px 225px 15px 255px/255px 15px 225px 15px;
+    transform: translate(-3px, -3px);
+    box-shadow: 7px 7px 0px rgba(40,40,40,0.2);
+  }
+
+  .sketchy-input {
+    border: 2px solid rgb(40, 40, 40);
+    border-radius: 10px 20px 10px 20px/20px 10px 20px 10px;
+    background: transparent;
+  }
+  
+  .sketchy-input:focus {
+    outline: none;
+    background: rgba(253, 252, 245, 0.9);
+    border-radius: 20px 10px 20px 10px/10px 20px 10px 20px;
+    box-shadow: 3px 3px 0px rgb(253, 216, 53);
+  }
+
+  .sketchy-img {
+    border-radius: 60% 40% 30% 70%/60% 30% 70% 40%;
+    border: 4px solid rgb(40, 40, 40);
+  }
+
+  .sketchy-box-yellow {
+    background-color: var(--primary);
+  }
+  .sketchy-box-blue {
+    background-color: var(--secondary);
+  }
+  .sketchy-box-pink {
+    background-color: var(--accent);
+  }
+}
